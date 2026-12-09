@@ -1,15 +1,9 @@
-# string
-first_name = "Gisa"
-print(f"Hello, {first_name}")
+# Type Casting
 
-# integers
-age = 25
-print(f'You are {age} years old')
+name = 'Gisa'
+age = 22
+gpa = 4.1
+is_student = True
 
-# floats
-price = 10.99
-print(f'The price is {price} rwf')
-
-# Boolean
-is_student = False
-print(f'Are you student?: {is_student}')
+gpa = int(gpa)
+print((gpa))
